@@ -4,7 +4,7 @@ A WhatsApp assistant that answers citizens' questions about the Personería de M
 public oversight office. It runs Llama 3 locally and grounds its answers in the office's public FAQ using retrieval
 (RAG).
 
-We built it as a college project in 2024, and it has no official link to the Personería. Beyond the chatbot itself, we
+We built it as a personal project in 2024, and it has no official link to the Personería. Beyond the chatbot itself, we
 wanted to find out which retrieval setup worked best, so we tested 18 of them.
 
 ## How it works
